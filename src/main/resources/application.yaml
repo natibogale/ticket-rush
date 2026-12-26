@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ticket-rush
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  docker:
+    compose:
+      lifecycle-management: start-only
