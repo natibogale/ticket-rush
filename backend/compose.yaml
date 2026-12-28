@@ -1,3 +1,4 @@
+name: ticket-rush
 services:
   postgres:
     image: postgres:18
